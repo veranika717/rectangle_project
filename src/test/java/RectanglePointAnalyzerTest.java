@@ -10,6 +10,7 @@ import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class RectanglePointAnalyzerTest {
+
     private static final String INSIDE =
             "Point is INSIDE the rectangle";
 
